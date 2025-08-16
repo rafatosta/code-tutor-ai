@@ -1,0 +1,5 @@
+numpy
+scikit-learn
+faiss-cpu
+sentence-transformers
+ollama
